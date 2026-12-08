@@ -1729,7 +1729,8 @@
                 "RequiresInboundWebhook",
                 "DetailedStatuses",
                 "EstimatedDeliveryDate",
-                "DelayDetection"
+                "DelayDetection",
+                "SmartMapping"
               ],
               "x-enumDescriptions": {
                 "Consolidator": "This carrier supports consolidating individual shipments into a single larger shipment.",
@@ -1741,7 +1742,8 @@
                 "RequiresInboundWebhook": "This carrier requires an inbound webhook ID to receive tracking updates.",
                 "DetailedStatuses": "This carrier returns status details via tracking",
                 "EstimatedDeliveryDate": "This carrier supports machine learning-based estimated delivery date predictions derived from historical tracking data.",
-                "DelayDetection": "This carrier supports machine learning-based shipment delay risk assessment."
+                "DelayDetection": "This carrier supports machine learning-based shipment delay risk assessment.",
+                "SmartMapping": "This carrier supports Smart Mapping."
               }
             }
           },
